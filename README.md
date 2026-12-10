@@ -5,6 +5,7 @@
 ![status](https://img.shields.io/badge/status-Day%200-blue) ![unity](https://img.shields.io/badge/Unity-2022.3%20LTS-black) ![lang](https://img.shields.io/badge/C%23-9.0-purple) ![license](https://img.shields.io/badge/license-MIT-green)
 
 **仓库**：[github.com/Glacierchuan/mini-1999](https://github.com/Glacierchuan/mini-1999)
+**进度与交接**：[Docs/05-进度与交接.md](Docs/05-进度与交接.md)（跨对话/跨天续接用）
 
 <!-- TODO Day 14: 换成战斗 GIF -->
 ![gameplay](Docs/images/gameplay.gif)
