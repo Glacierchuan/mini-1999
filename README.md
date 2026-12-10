@@ -2,7 +2,9 @@
 
 > 独立开发的 Unity 2D 卡牌战斗 Demo，原型对标《重返未来：1999》的战斗内核：**3 人小队 + 合卡 + 激情大招**。
 
-![status](https://img.shields.io/badge/status-Day%200-blue) ![unity](https://img.shields.io/badge/Unity-2022.3%20LTS-black) ![lang](https://img.shields.io/badge/C%23-9.0-purple)
+![status](https://img.shields.io/badge/status-Day%200-blue) ![unity](https://img.shields.io/badge/Unity-2022.3%20LTS-black) ![lang](https://img.shields.io/badge/C%23-9.0-purple) ![license](https://img.shields.io/badge/license-MIT-green)
+
+**仓库**：[github.com/Glacierchuan/mini-1999](https://github.com/Glacierchuan/mini-1999)
 
 <!-- TODO Day 14: 换成战斗 GIF -->
 ![gameplay](Docs/images/gameplay.gif)
