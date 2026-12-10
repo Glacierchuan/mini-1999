@@ -1,4 +1,4 @@
-# 一键完成 Day 0 的 Unity 工程搭建（需已登录并激活许可证）
+﻿# 一键完成 Day 0 的 Unity 工程搭建（需已登录并激活许可证）
 # 用法: powershell -ExecutionPolicy Bypass -File F:\Projects\Mini1999\Tools\setup-unity-project.ps1
 $ErrorActionPreference = "Stop"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8

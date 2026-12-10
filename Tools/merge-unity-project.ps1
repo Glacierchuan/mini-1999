@@ -1,4 +1,4 @@
-# 把 Unity Hub 新建的工程（如 F:\Projects\Mini1999Unity）合并进当前仓库目录
+﻿# 把 Unity Hub 新建的工程（如 F:\Projects\Mini1999Unity）合并进当前仓库目录
 # 用法: powershell -ExecutionPolicy Bypass -File F:\Projects\Mini1999\Tools\merge-unity-project.ps1 [-From F:\Projects\Mini1999Unity]
 param(
     [string]$From = "F:\Projects\Mini1999Unity",

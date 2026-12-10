@@ -1,4 +1,4 @@
-# 静默安装 Unity 2022.3.62f2 到 F 盘（需要管理员权限）
+﻿# 静默安装 Unity 2022.3.62f2 到 F 盘（需要管理员权限）
 # 用法: powershell -ExecutionPolicy Bypass -File install-unity-editor.ps1
 $ErrorActionPreference = "Stop"
 
