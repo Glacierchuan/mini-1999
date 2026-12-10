@@ -25,7 +25,17 @@ Write-Host "✅ 许可证 OK" -ForegroundColor Green
 # ---------- 2. 建临时工程 ----------
 Write-Host "[2/5] 创建工程 $Temp …"
 if (Test-Path $Temp) { Remove-Item -Recurse -Force $Temp }
+if (Test-Path $Log) { Remove-Item $Log -Force }
 & $Unity -createProject $Temp -quit -batchmode -nographics -logFile $Log
+
+# 注意：Windows 上 Unity.exe 可能"先返回、后完成"（会重启自身进程），
+# 所以不能立刻判断 Assets 是否存在，要等日志出现结束标记。
+$deadline = (Get-Date).AddMinutes(15)
+while ((Get-Date) -lt $deadline) {
+    $logText = if (Test-Path $Log) { Get-Content $Log -Raw -ErrorAction SilentlyContinue } else { "" }
+    if ($logText -match "Exiting batchmode successfully") { break }
+    Start-Sleep -Seconds 5
+}
 if (-not (Test-Path (Join-Path $Temp "Assets"))) {
     Write-Host "❌ 工程创建失败，看日志: $Log" -ForegroundColor Red
     Get-Content $Log -Tail 20
