@@ -74,7 +74,7 @@ Pool: ObjectPool<T> → CardView / DamagePopup / HitEffect
 
 - 直接玩：下载 `Build/Mini1999_Windows.zip` 解压运行 `Mini1999.exe`（TODO Day 14）
 - 视频演示：TODO 60 秒
-- 源码：Unity 2022.3.62f3，`2D (Core)` 模板，打开 `Assets/Scenes/Battle.unity` 按 Play
+- 源码：Unity 2022.3.62f2，`2D (Core)` 模板，打开 `Assets/Scenes/Battle.unity` 按 Play
 
 ---
 
